@@ -70,10 +70,15 @@ README duoc cap nhat cung voi thay doi san pham. Trang thai kiem chung duoc ghi 
 
 ## Ghi chu bo sung theo review
 
-- scores.txt duoc doc/ghi theo thu muc lam viec hien tai; un.ps1 chuyen thu muc ve thu muc du an truoc khi chay. Neu chay tu IDE, tep diem co the duoc tao o working directory do IDE cau hinh.
-- Ma nguon hien tai van dung LinkedList<Point>; cac vong lap truy cap theo chi so trong 	ick() va ebuildBoard() co the thanh O(n^2) khi ran dai. Day la han che da ghi nhan, chua chuyen sang ecord Cell/iterator.
-- Chua co pom.xml/Gradle va chua co bo test don vi JUnit. Dung un.bat/un.ps1 de bien dich bang javac --release 17.
+- scores.txt duoc doc/ghi theo thu muc lam viec hien tai; 
+un.ps1 chuyen thu muc ve thu muc du an truoc khi chay. Neu chay tu IDE, tep diem co the duoc tao o working directory do IDE cau hinh.
+- Ma nguon hien tai van dung LinkedList<Point>; cac vong lap truy cap theo chi so trong 	ick() va 
+ebuildBoard() co the thanh O(n^2) khi ran dai. Day la han che da ghi nhan, chua chuyen sang 
+ecord Cell/iterator.
+- Chua co pom.xml/Gradle va chua co bo test don vi JUnit. Dung 
+un.bat/
+un.ps1 de bien dich bang javac --release 17.
 - Review phat hien cac lenh cu co the con trong hang doi khi game over; game hien xoa lenh cho truoc man hinh hoi choi lai. Cac ca kiem thu moi can duoc chay lai truoc khi ghi nhan Dat.
 
-
+*LƯU Ý: KHÔNG CĂN CHỈNH ĐƯỢC LỀ, THIẾU CODE PHẦN ĐÓ, NẾU CÓ ĐỌC ĐƯỢC THÌ NHỚ SỬA, MAY CODE OK, CHẠY OK NÊN ĐƯỢC 8 ĐIỂM, NHỚ SỬA, NHỚ HỌC CODE, BỔ CODE RA MÀ HỌC, CHO T XIN 1 SAO NHÉ*
 
